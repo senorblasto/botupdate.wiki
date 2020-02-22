@@ -1,6 +1,6 @@
 # BotUpdate Deserves a Sound Track
 
-## BlastoLabs has volunteered to create one.
+## [BlastoLabs](http:s//blastolabs.com)has volunteered to create one.
 
 ### Our inspiration came mostly from the following Text written BotUpdates creator in his own words:
 * "I only ask that they be clearly marked as “derivative and creative works” and contain a link to the original, unedited material."
